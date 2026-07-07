@@ -1,4 +1,4 @@
-# Banking Management System
+# Secure Banking Management System
 
 ## Overview
 
@@ -20,25 +20,6 @@ A secure Banking Management System developed in Python using Object-Oriented Pro
 - Object-Oriented Programming
 - File Handling
 
-## Installation
 
-```bash
-git clone https://github.com/yourusername/Banking-Management-System.git
-```
 
-Run:
 
-```bash
-python main.py
-```
-
-## Future Improvements
-
-- Database Integration
-- GUI Interface
-- Transaction History
-- Email Notifications
-
-## Author
-
-Sofiyan Shaikh
